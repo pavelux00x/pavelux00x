@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pavel</h1>
+<h1 align="center">Pavel</h1>
 <h3 align="center">DevOps Engineer </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pavelux00x&label=Profile%20views&color=0e75b6&style=flat" alt="pavelux00x" /> </p>
